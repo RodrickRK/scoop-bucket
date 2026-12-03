@@ -1,19 +1,19 @@
 {
-    "version": "0.7.1",
+    "version": "0.9.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RodrickRK/boox-debloat/releases/download/v0.7.1/boox-debloat_0.7.1_windows_amd64.zip",
+            "url": "https://github.com/RodrickRK/boox-debloat/releases/download/v0.9.0/boox-debloat_0.9.0_windows_amd64.zip",
             "bin": [
                 "boox-debloat.exe"
             ],
-            "hash": "30f3da9d7746313c4bb3555c4b16f1c0db70364b567fe89182584b19872ceecb"
+            "hash": "d29a28b339304a5389f7f9883b8e22dc4206efa0e0b6e6bfe11cebebc4f6124a"
         },
         "arm64": {
-            "url": "https://github.com/RodrickRK/boox-debloat/releases/download/v0.7.1/boox-debloat_0.7.1_windows_arm64.zip",
+            "url": "https://github.com/RodrickRK/boox-debloat/releases/download/v0.9.0/boox-debloat_0.9.0_windows_arm64.zip",
             "bin": [
                 "boox-debloat.exe"
             ],
-            "hash": "f5b790d2275716d76ec892441c34cb9bc156f5cf803275bd9ba00969a0b35709"
+            "hash": "decea54365ce1c38a6d909f33cd39afaf87b48f5d73da8c2abb73650a8bbd37a"
         }
     },
     "homepage": "https://github.com/RodrickRK/boox-debloat",
